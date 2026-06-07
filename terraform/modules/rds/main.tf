@@ -71,7 +71,7 @@ resource "aws_db_instance" "postgres" {
   instance_class         = "db.t3.micro"
   allocated_storage      = 20
   db_name                = "retaildb"
-  username               = "admin"
+  username               = "postgresadmin"
   password               = random_password.postgres.result
   db_subnet_group_name   = aws_db_subnet_group.main.name
   vpc_security_group_ids = [aws_security_group.rds.id]
@@ -109,7 +109,7 @@ resource "aws_secretsmanager_secret" "postgres" {
 resource "aws_secretsmanager_secret_version" "postgres" {
   secret_id = aws_secretsmanager_secret.postgres.id
   secret_string = jsonencode({
-    username = "admin"
+    username = "postgresadmin"
     password = random_password.postgres.result
     host     = aws_db_instance.postgres.address
     port     = 5432

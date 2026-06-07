@@ -17,3 +17,18 @@ output "vpc_id" {
 output "assets_bucket_name" {
   value = module.s3_lambda.bucket_name
 }
+
+output "dev_view_access_key" {
+  value     = module.iam.dev_view_access_key
+  sensitive = true
+}
+
+output "dev_view_secret_key" {
+  value     = module.iam.dev_view_secret_key
+  sensitive = true
+}
+
+output "dev_view_password" {
+  value     = module.iam.dev_view_password
+  sensitive = true
+}
