@@ -7,7 +7,7 @@
   "cluster_endpoint": {
     "sensitive": false,
     "type": "string",
-    "value": "https://2AACC4748D042D593010B2F6A4135CEF.gr7.us-east-1.eks.amazonaws.com"
+    "value": "https://AAB7031A18401B478D2E61DF4ACF3918.gr7.us-east-1.eks.amazonaws.com"
   },
   "cluster_name": {
     "sensitive": false,
@@ -17,17 +17,17 @@
   "dev_view_access_key": {
     "sensitive": true,
     "type": "string",
-    "value": "REDACTED"
+    "value": "REDACTED - Check the Document"
   },
   "dev_view_password": {
     "sensitive": true,
     "type": "string",
-    "value": "REDACTED"
+    "value": "REDACTED - Check the Document"
   },
   "dev_view_secret_key": {
     "sensitive": true,
     "type": "string",
-    "value": "REDACTED"
+    "value": "REDACTED - Check the Document"
   },
   "region": {
     "sensitive": false,
@@ -37,6 +37,6 @@
   "vpc_id": {
     "sensitive": false,
     "type": "string",
-    "value": "vpc-0251c198b562fff2e"
+    "value": "vpc-05a72327d8042a1f0"
   }
 }
